@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"line_following\startup_stm32f103xb.o"
+"line_following\main.o"
+"line_following\gpio.o"
+"line_following\tim.o"
+"line_following\usart.o"
+"line_following\stm32f1xx_it.o"
+"line_following\stm32f1xx_hal_msp.o"
+"line_following\stm32f1xx_hal_gpio_ex.o"
+"line_following\stm32f1xx_hal_tim.o"
+"line_following\stm32f1xx_hal_tim_ex.o"
+"line_following\stm32f1xx_hal.o"
+"line_following\stm32f1xx_hal_rcc.o"
+"line_following\stm32f1xx_hal_rcc_ex.o"
+"line_following\stm32f1xx_hal_gpio.o"
+"line_following\stm32f1xx_hal_dma.o"
+"line_following\stm32f1xx_hal_cortex.o"
+"line_following\stm32f1xx_hal_pwr.o"
+"line_following\stm32f1xx_hal_flash.o"
+"line_following\stm32f1xx_hal_flash_ex.o"
+"line_following\stm32f1xx_hal_exti.o"
+"line_following\stm32f1xx_hal_uart.o"
+"line_following\system_stm32f1xx.o"
+--strict --scatter "line_following\line_following.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "line_following.map" -o line_following\line_following.axf
